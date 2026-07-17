@@ -1,0 +1,22 @@
+{
+    "raw_row_count": 541909,
+    "cleaned_row_count": 401556,
+    "removed_records": {
+        "missing_customer_id": 135080,
+        "duplicate_rows": 5225,
+        "zero_or_negative_price": 40,
+        "invalid_negative_quantity": 0,
+        "extreme_quantities": 4,
+        "extreme_prices": 4,
+        "invalid_dates": 0
+    },
+    "metrics": {
+        "date_range_start": "2010-12-01 08:26:00",
+        "date_range_end": "2011-12-09 12:50:00",
+        "unique_customers": 4370,
+        "unique_invoices": 22178,
+        "unique_products": 3683,
+        "unique_countries": 37,
+        "total_cancellations": 8872
+    }
+}

@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data Files (Keep processed schemas for reproducibility if small, but exclude raw source files)
+data/raw/
+*.xlsx
+*.zip
+*.csv
+
+# Models
+models/*.joblib
+
+# Logs and Caches
+*.log
+.streamlit/
